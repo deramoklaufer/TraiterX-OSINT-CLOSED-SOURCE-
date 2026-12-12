@@ -59,3 +59,8 @@ opencv-python = saving media of what youve found through sources
 pyaudio = to play playable medias youve found through sources
 
 pyperclip = copying every information/result of the stuff youve found through medias
+
+
+--- WARNING ---
+
+!!!!!!! SOME OF THE MODULES FROM UP MAY BE NOT NEEDED ANYMORE, INSTALL THE MODULES WHICH THE CODE ERRORS YOU DONT HAVE.
